@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation Here -->
+<nav>
+    <div class="logo">Nexus Digital Hub</div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Overview</a></li>
+        <li><a href="stages.html">Stages</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="budget.html">Budget</a></li>
+        <li><a href="growth.html">Growth</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+<section>
+    <h2>Contact Nexus Digital Hub</h2>
+
+    <form onsubmit="return validateForm()">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p id="formMessage"></p>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
